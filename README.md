@@ -39,8 +39,9 @@ Languages:
 - 👋 Hi, I’m @RubeldiRubelda
 - 🧀 I’m from Switzerland.
 - 👀 I’m interested in JS , HTML, CSS , Discord.JS , Python , Programming
-- 🌱 I’m currently learning  Python , C# , SQL 
-- 📫 How to reach me: You can reach me on Discord. @einfachruebel
+- 💪 My Skills: Web Front & Backend, Automation, IT-Security, C#, VB.NET, SQL, Business Analysis, AI Scientist
+- 🌱 I’m currently learning  Python , C# , VB.NET
+- 📫 You can reach me on Discord. @einfachruebel
 - 📧 Mail: githubcontact@benjamink.ch
 
 <!---
