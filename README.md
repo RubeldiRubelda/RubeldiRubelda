@@ -2,7 +2,7 @@
 
 🇨🇭 Software developer apprentice from Switzerland  
 🖥️ Self-hosting enthusiast & professional side-quester  
-🏍️ Supermoto rider
+🏍️ I have the coolest (and most expensive) hobby on earth Supermoto rider
 
 I write code, break servers and occasionally ride a motorcycle that may or may not have less uptime than my homelab.
 
