@@ -8,19 +8,23 @@ I write code, break servers and occasionally ride a motorcycle that may or may n
 
 ### tech (things i've opened at least once)
 
-[![Tech stack](https://skillicons.dev/icons?i=cs,dotnet,go,py,js,ts,html,css,php,mysql,sqlite,wordpress,androidstudio,arduino,md&perline=9)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=cs,dotnet,go,py,js,ts,html,css,php&perline=9)](https://skillicons.dev)
+
+[![Development tools](https://go-skill-icons.vercel.app/api/icons?i=mysql,sqlite,wordpress,androidstudio,arduino,markdown,vscode,visualstudio,nodejs,visualbasic,json,yaml&perline=9)](https://github.com/LelouchFR/skill-icons)
 
 ### infrastructure & tools
 
-[![Infrastructure](https://skillicons.dev/icons?i=linux,windows,ubuntu,mint,kali,docker,bash,powershell,git,github,bitbucket,raspberrypi,netlify,vercel,obsidian&perline=9)](https://skillicons.dev)
+[![Infrastructure](https://go-skill-icons.vercel.app/api/icons?i=linux,windows,ubuntu,mint,kali,docker,bash,powershell,git,github,bitbucket,raspberrypi,netlify,vercel,obsidian,proxmox,portainer,tailscale&perline=9)](https://github.com/LelouchFR/skill-icons)
 
-Proxmox · Home Assistant · AdGuard Home · Zorin OS
+<img src="./assets/icons/home-assistant.svg" width="48" height="48" alt="home-assistant" title="home-assistant"> <img src="./assets/icons/adguard-home.svg" width="48" height="48" alt="adguard-home" title="adguard-home"> <img src="./assets/icons/zorin-os.svg" width="48" height="48" alt="zorin-os" title="zorin-os"> <img src="./assets/icons/nextcloud.svg" width="48" height="48" alt="nextcloud" title="nextcloud">
 
 ### influencer department (allegedly)
 
-[![Creative and social tools](https://skillicons.dev/icons?i=ps,instagram,discord,gmail,linkedin&perline=9)](https://skillicons.dev)
+[![Creative and social tools](https://go-skill-icons.vercel.app/api/icons?i=photoshop,davinci,instagram,discord,gmail,linkedin,youtube&perline=9)](https://github.com/LelouchFR/skill-icons)
 
-DaVinci Resolve
+### office & corporate survival
+
+[![Office and collaboration](https://go-skill-icons.vercel.app/api/icons?i=word,excel,powerpoint,outlook,onenote,onedrive,teams,confluence,jira&perline=9)](https://github.com/LelouchFR/skill-icons)
 
 *Seeing an icon once qualifies as professional experience.*
 
