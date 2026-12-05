@@ -6,15 +6,23 @@
 
 I write code, break servers and occasionally ride a motorcycle that may or may not have less uptime than my homelab.
 
-### tech
+### tech (things i've opened at least once)
 
-[![Tech stack](https://skillicons.dev/icons?i=cs,dotnet,go,py,js,ts,html,css,php&perline=9)](https://skillicons.dev)
+[![Tech stack](https://skillicons.dev/icons?i=cs,dotnet,go,py,js,ts,html,css,php,mysql,sqlite,wordpress,androidstudio,arduino,md&perline=9)](https://skillicons.dev)
 
 ### infrastructure & tools
 
-[![Infrastructure](https://skillicons.dev/icons?i=linux,docker,bash,git,github,raspberrypi,mysql&perline=9)](https://skillicons.dev)
+[![Infrastructure](https://skillicons.dev/icons?i=linux,windows,ubuntu,mint,kali,docker,bash,powershell,git,github,bitbucket,raspberrypi,netlify,vercel,obsidian&perline=9)](https://skillicons.dev)
 
-Proxmox · Home Assistant · AdGuard Home
+Proxmox · Home Assistant · AdGuard Home · Zorin OS
+
+### influencer department (allegedly)
+
+[![Creative and social tools](https://skillicons.dev/icons?i=ps,instagram,discord,gmail,linkedin&perline=9)](https://skillicons.dev)
+
+DaVinci Resolve
+
+*Seeing an icon once qualifies as professional experience.*
 
 ### send me money (highly important)
 
