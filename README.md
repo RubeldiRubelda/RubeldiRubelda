@@ -1,50 +1,107 @@
-## My Profile:
+<div align="center">
 
-Send me Money: :) 
+<img src="./assets/garage-os.svg" alt="Garage OS — Supermoto developer dashboard" width="100%">
 
-![Binance](https://img.shields.io/badge/Binance-FCD535?style=for-the-badge&logo=binance&logoColor=white)
-![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)
+<sub>EST. SWITZERLAND · SOFTWARE ENGINEERING APPRENTICE · PERMANENTLY IN BETA</sub>
 
-Can't live without: 
+</div>
 
-![YouTube Music](https://img.shields.io/badge/YouTube_Music-FF0000?style=for-the-badge&logo=youtube-music&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Zorin OS](https://img.shields.io/badge/-Zorin%20OS-%2310AAEB?style=for-the-badge&logo=zorin&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-	![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-  ![Zigbee](https://img.shields.io/badge/zigbee-%23EB0443.svg?style=for-the-badge&logo=zigbee&logoColor=white)
-  ![Google](https://img.shields.io/badge/google-4285F4?style=for-the-badge&logo=google&logoColor=white)
-  ![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
-![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)
-![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)
-![Google Chrome](https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white)
+## 01 / Rider profile
 
-Frameworks ⚜️: 
+```yaml
+rider: Benjamin
+handle: RubeldiRubelda
+class: Informatiker EFZ / Software Development
+bike: SWM SM 125 R
+environment: Linux + self-hosted infrastructure
+fuel: curiosity
+check_engine: probably a side project
+```
 
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+I build software, run my own servers and enjoy figuring out how things work — especially when they weren't designed to be modified in the first place.
 
-Languages: 
+If I'm not debugging code, I'm probably debugging my homelab or thinking about motorcycles.
 
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
+## 02 / The workshop
 
+| Bay | Equipment |
+| :--- | :--- |
+| `01 ENGINE` | C# / .NET · Python · Go |
+| `02 BODYWORK` | HTML · CSS · JavaScript · TypeScript |
+| `03 ELECTRICS` | Linux · Bash · Git · Docker |
+| `04 PIT WALL` | Proxmox · Home Assistant · AdGuard Home |
+| `05 DIAGNOSTICS` | Networking · HTTP · DNS · SQL |
 
-- 👋 Hi, I’m @RubeldiRubelda
-- 🧀 I’m from Switzerland.
-- 👀 I’m interested in JS , HTML, CSS , Discord.JS , Python , Programming
-- 💪 My Skills: Web Front & Backend, Automation, IT-Security, C#, VB.NET, SQL, Business Analysis, AI Scientist
-- 🌱 I’m currently learning  Python , C# , VB.NET
-- 📫 You can reach me on Discord. @einfachruebel
-- 📧 Mail: githubcontact@benjamink.ch
+## 03 / Projects in the garage
 
-<!---
-RubeldiRubelda/RubeldiRubelda is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<table>
+<tr><td width="50%">
+
+**[RadioRescue / revanced-mediayou](https://github.com/RubeldiRubelda/revanced-mediayou)**
+
+Reverse-engineering legacy internet radio services and giving old hardware a second life.
+
+`NETWORKING` · `SELF-HOSTING`
+
+</td><td width="50%">
+
+**[SchulnetzREvanced](https://github.com/RubeldiRubelda/SchulnetzREvanced)**
+
+Because even school software deserves a visual upgrade.
+
+`WEB` · `BROWSER EXTENSION`
+
+</td></tr>
+<tr><td>
+
+**[Home Assistant PC Sync](https://github.com/RubeldiRubelda/Home-Assistant-PC-Sync)**
+
+Bringing desktop systems and home automation together.
+
+`AUTOMATION` · `HOMELAB`
+
+</td><td>
+
+**[BBZW Cheat Sheets](https://github.com/RubeldiRubelda/BBZW_Arbeitsbl-tter_und_Cheat_Sheets_INA)**
+
+Notes and resources from the software development apprenticeship.
+
+`LEARNING` · `DOCUMENTATION`
+
+</td></tr>
+</table>
+
+## 04 / Garage diagnostics
+
+```text
+$ garagectl status
+
+  [ OK ]  Developer mode
+  [ OK ]  Homelab obsession
+  [ OK ]  Supermoto enthusiasm
+  [WARN]  Number of unfinished projects
+  [WARN]  Swiss winter detected
+
+  > No critical errors. Just feature requests.
+```
+
+<details>
+<summary><b>Open service manual / FAQ</b></summary>
+
+**Why self-host?** Because fixing my own infrastructure is apparently a hobby.
+
+**Why supermoto?** One cylinder is enough. One server isn't.
+
+**Favorite development workflow?** Build it, break it, read the logs, fix it, repeat.
+
+</details>
+
+---
+
+<div align="center">
+
+**RIDE. CODE. REPEAT.**
+
+<sub>Made with questionable amounts of curiosity in Switzerland 🇨🇭</sub>
+
+</div>
