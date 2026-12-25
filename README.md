@@ -10,21 +10,21 @@ I write code, break servers and occasionally ride a motorcycle that may or may n
 
 [![Languages](https://skillicons.dev/icons?i=cs,dotnet,go,py,js,ts,html,css,php&perline=9)](https://skillicons.dev)
 
-[![Development tools](https://go-skill-icons.vercel.app/api/icons?i=mysql,sqlite,wordpress,androidstudio,arduino,markdown,vscode,visualstudio,nodejs,visualbasic,json,yaml&perline=9)](https://github.com/LelouchFR/skill-icons)
+[![Development tools](./assets/icons/development.svg)](https://github.com/LelouchFR/skill-icons)
 
 ### infrastructure & tools
 
-[![Infrastructure](https://go-skill-icons.vercel.app/api/icons?i=linux,windows,ubuntu,mint,kali,docker,bash,powershell,git,github,bitbucket,raspberrypi,netlify,vercel,obsidian,proxmox,portainer,tailscale&perline=9)](https://github.com/LelouchFR/skill-icons)
+[![Infrastructure](./assets/icons/infrastructure.svg)](https://github.com/LelouchFR/skill-icons)
 
 <img src="./assets/icons/home-assistant.svg" width="48" height="48" alt="home-assistant" title="home-assistant"> <img src="./assets/icons/adguard-home.svg" width="48" height="48" alt="adguard-home" title="adguard-home"> <img src="./assets/icons/zorin-os.svg" width="48" height="48" alt="zorin-os" title="zorin-os"> <img src="./assets/icons/nextcloud.svg" width="48" height="48" alt="nextcloud" title="nextcloud">
 
 ### influencer department (allegedly)
 
-[![Creative and social tools](https://go-skill-icons.vercel.app/api/icons?i=photoshop,davinci,instagram,discord,gmail,linkedin,youtube&perline=9)](https://github.com/LelouchFR/skill-icons)
+[![Creative and social tools](./assets/icons/creative.svg)](https://github.com/LelouchFR/skill-icons)
 
 ### office & corporate survival
 
-[![Office and collaboration](https://go-skill-icons.vercel.app/api/icons?i=word,excel,powerpoint,outlook,onenote,onedrive,teams,confluence,jira&perline=9)](https://github.com/LelouchFR/skill-icons)
+[![Office and collaboration](./assets/icons/office.svg)](https://github.com/LelouchFR/skill-icons)
 
 *Seeing an icon once qualifies as professional experience.*
 
